@@ -2,7 +2,7 @@
 
 [[file:./.assets/fastfetch.jpg]]
 
-# Applications used
+* Applications used
 - bash 
 - emacs
 - tmux 
@@ -13,7 +13,7 @@
 - dmenu
 - slstatus
 
-# Dependencies
+* Dependencies
 - make and pkg-config [for configuring suckless tools]
 - [[https://github.com/be5invis/iosevka][Iosevka font]]
 - Xorg, X11, Xft and Xinerama
