@@ -1,0 +1,22 @@
+#+TITLE: Subramanya's dotfiles
+
+[[file:./.assets/fastfetch.jpg]]
+
+# Applications used
+- bash 
+- emacs
+- tmux 
+- vim
+- newsboat
+- dwm
+- st
+- dmenu
+- slstatus
+
+# Dependencies
+- make and pkg-config [for configuring suckless tools]
+- [[https://github.com/be5invis/iosevka][Iosevka font]]
+- Xorg, X11, Xft and Xinerama
+- flameshot for screenshots
+- brave browser
+- zathura
